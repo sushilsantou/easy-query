@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Front desk dashboard · easy-query</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+  <!-- Login -->
+  <section id="login" class="login" hidden>
+    <form id="login-form" class="login-card">
+      <div class="brand"><span class="mark">eq</span>easy-query</div>
+      <h1>Owner dashboard</h1>
+      <p class="muted">Enter the admin password to see inquiries and leads.</p>
+      <input id="password" type="password" placeholder="Admin password" autocomplete="current-password" required>
+      <p id="login-error" class="error" role="alert"></p>
+      <button class="btn" type="submit">Sign in</button>
+      <p id="demo-hint" class="hint" hidden>Demo password: <code>demo123</code></p>
+    </form>
+  </section>
+
+  <!-- Dashboard -->
+  <div id="app" hidden>
+    <header class="top">
+      <div class="brand"><span class="mark">eq</span>easy-query</div>
+      <div class="top-title"><b id="biz-name">…</b><span id="mode-pill" class="pill"></span></div>
+      <a class="link" href="/" target="_blank">View website ↗</a>
+      <button id="logout" class="btn-ghost" type="button">Sign out</button>
+    </header>
+
+    <main class="wrap">
+      <section class="kpis">
+        <div class="kpi"><span>Conversations</span><b id="k-conv">–</b></div>
+        <div class="kpi"><span>Questions asked</span><b id="k-q">–</b></div>
+        <div class="kpi kpi-lime"><span>Answered by assistant</span><b id="k-rate">–</b></div>
+        <div class="kpi kpi-orange"><span>New leads</span><b id="k-leads">–</b><small id="k-leads-total"></small></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>Leads</h2><p class="muted">People who asked the team to get in touch. Update the status as you follow up.</p></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Name</th><th>Contact</th><th>Interested in</th><th>Note</th><th>When</th><th>Status</th></tr></thead>
+            <tbody id="leads"></tbody>
+          </table>
+        </div>
+        <p id="leads-empty" class="empty" hidden>No leads yet. They'll appear here when visitors leave their details in the chat.</p>
+      </section>
+
+      <div class="grid2">
+        <section class="panel">
+          <div class="panel-head"><h2>Questions the assistant couldn't answer</h2><p class="muted">Add these to the knowledge base and the assistant will answer them next time.</p></div>
+          <ul id="unanswered" class="qlist"></ul>
+          <p id="unanswered-empty" class="empty" hidden>Nothing here. Every question so far was answered. 🎉</p>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><h2>Recent conversations</h2><p class="muted">Click one to read the transcript.</p></div>
+          <ul id="convs" class="convs"></ul>
+          <p id="convs-empty" class="empty" hidden>No conversations yet. Open the website and ask the assistant something.</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Transcript drawer -->
+  <aside id="drawer" class="drawer" hidden>
+    <div class="drawer-head"><b>Conversation</b><button id="drawer-close" class="btn-ghost" type="button">Close</button></div>
+    <div id="transcript" class="transcript"></div>
+  </aside>
+
+  <script src="/static/admin.js"></script>
+</body>
+</html>

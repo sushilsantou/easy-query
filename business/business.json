@@ -1,0 +1,31 @@
+{
+  "name": "Northline Fitness",
+  "tagline": "Strength, conditioning and community in Ottawa",
+  "assistant_name": "Nora",
+  "greeting": "Hey! I'm Nora, Northline's front desk assistant. Ask me about memberships, classes or hours, or grab a free 7-day pass.",
+  "quick_replies": [
+    "How much is a membership?",
+    "Can I try it for free?",
+    "What classes do you run?",
+    "What are your hours?"
+  ],
+  "brand": {
+    "primary": "#D4FF3A",
+    "on_primary": "#0E0F12",
+    "accent": "#FF5A36",
+    "surface": "#14161B"
+  },
+  "contact": {
+    "phone": "(613) 555-0142",
+    "email": "hello@northline.example",
+    "address": "88 Riverside Lane, Ottawa, ON"
+  },
+  "search_stopwords": ["gym", "northline", "fitness", "studio"],
+  "lead_interests": [
+    "Free 7-day pass",
+    "Membership sign-up",
+    "Personal training",
+    "Classes",
+    "Something else"
+  ]
+}

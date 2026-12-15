@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northline Fitness · Ottawa</title>
+  <meta name="description" content="Demo gym website showing the easy-query AI front desk assistant.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/site.css">
+</head>
+<body>
+  <div class="demo-ribbon">
+    <span><b>Live demo:</b> Northline Fitness is a made-up gym. Try the AI front desk in the corner →</span>
+    <a href="/admin">Owner dashboard</a>
+  </div>
+
+  <header class="nav">
+    <a class="logo" href="/"><span class="logo-mark">N</span>NORTHLINE</a>
+    <nav>
+      <a href="#memberships">Memberships</a>
+      <a href="#classes">Classes</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <button class="btn btn-sm" data-ask="I'd like to claim the free 7-day pass">Free 7-day pass</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Ottawa · Open 24/7 for members</p>
+        <h1>Stronger<br>starts <span class="hl">here.</span></h1>
+        <p class="lead">Coached strength, sweaty HIIT and a community that shows up. Try Northline free for 7 days with no contract and no pressure.</p>
+        <div class="hero-cta">
+          <button class="btn" data-ask="I'd like to claim the free 7-day pass">Claim your free week</button>
+          <button class="btn btn-ghost" data-ask="What classes do you run?">See classes</button>
+        </div>
+        <ul class="hero-stats">
+          <li><b>8</b><span>squat racks</span></li>
+          <li><b>21</b><span>classes a week</span></li>
+          <li><b>24/7</b><span>member access</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="card float-a"><span class="pill">Today 6:00 PM</span><b>Strength Club</b><small>12 of 18 spots left</small></div>
+        <div class="card float-b"><span class="pill pill-acc">Personal best</span><b>Deadlift 140 kg</b><small>+10 kg this month</small></div>
+        <div class="big-n">N</div>
+      </div>
+    </section>
+
+    <section id="memberships" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Memberships</p>
+        <h2>Simple plans. No surprises.</h2>
+        <p class="muted">All prices in CAD, plus HST. Students and seniors save 20%.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Flex Monthly</h3>
+          <p class="price">$59<span>/mo</span></p>
+          <ul><li>Full gym access</li><li>24/7 key fob entry</li><li>Cancel with 30 days' notice</li></ul>
+          <button class="btn btn-ghost" data-ask="Tell me about the Flex Monthly membership">Ask about Flex</button>
+        </article>
+        <article class="plan plan-hot">
+          <span class="badge">Most popular</span>
+          <h3>All-In Monthly</h3>
+          <p class="price">$89<span>/mo</span></p>
+          <ul><li>Gym + unlimited classes</li><li>24/7 key fob entry</li><li>Free orientation session</li></ul>
+          <button class="btn" data-ask="I want to sign up for All-In Monthly">Join All-In</button>
+        </article>
+        <article class="plan">
+          <h3>Annual</h3>
+          <p class="price">$549<span>/yr</span></p>
+          <ul><li>About $46 a month</li><li>2 free PT sessions</li><li>No key fob fee</li></ul>
+          <button class="btn btn-ghost" data-ask="Tell me about the Annual membership">Ask about Annual</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="classes" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Classes</p>
+        <h2>Find your kind of sweat.</h2>
+      </div>
+      <div class="classes">
+        <div class="class-tile"><b>Northline HIIT</b><span>45 min · all levels</span></div>
+        <div class="class-tile"><b>Strength Club</b><span>60 min · coached barbell</span></div>
+        <div class="class-tile"><b>Spin</b><span>45 min · 14 bikes</span></div>
+        <div class="class-tile"><b>Yoga Flow</b><span>60 min · mats provided</span></div>
+        <div class="class-tile"><b>Boxing Conditioning</b><span>45 min · gloves to borrow</span></div>
+        <div class="class-tile"><b>Mobility &amp; Stretch</b><span>30 min · recovery</span></div>
+      </div>
+      <p class="center"><button class="btn btn-ghost" data-ask="What's the weekly class schedule?">Ask Nora for the schedule</button></p>
+    </section>
+
+    <section id="visit" class="section visit">
+      <div>
+        <p class="eyebrow">Visit us</p>
+        <h2>88 Riverside Lane, Ottawa</h2>
+        <p class="muted">Free parking behind the building · Bus routes 7 and 12</p>
+        <dl class="hours">
+          <dt>Mon – Fri</dt><dd>5:30 AM – 10:00 PM</dd>
+          <dt>Sat – Sun</dt><dd>7:00 AM – 8:00 PM</dd>
+          <dt>Members</dt><dd>24/7 with key fob</dd>
+        </dl>
+      </div>
+      <div class="visit-card">
+        <b>Questions at 2 AM?</b>
+        <p>Nora, our front desk assistant, answers instantly about prices, classes, policies and more, any time.</p>
+        <button class="btn" data-ask="Do you have a sauna?">Ask Nora something</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><b>Northline Fitness</b> is a fictional business created to demo <b>easy-query</b>, an AI front desk for small businesses.</p>
+    <p class="muted">(613) 555-0142 · hello@northline.example</p>
+  </footer>
+
+  <script>
+    // Buttons with data-ask open the assistant with that question.
+    document.addEventListener("click", (e) => {
+      const q = e.target.closest("[data-ask]");
+      if (q && window.easyQuery) window.easyQuery.ask(q.dataset.ask);
+    });
+  </script>
+  <!-- The whole assistant is this one line; it can be pasted into any client website. -->
+  <script src="/static/widget.js" defer></script>
+</body>
+</html>
