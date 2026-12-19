@@ -6,6 +6,10 @@ the owner a dashboard of every inquiry.
 
 This repo ships with a demo for **Northline Fitness**, a fictional gym in Ottawa.
 
+| Chat answering from the business's docs | Lead capture | Owner dashboard |
+| --- | --- | --- |
+| ![Chat answering a price question](docs/screenshots/chat.png) | ![Lead form in the chat](docs/screenshots/lead-form.png) | ![Owner dashboard](docs/screenshots/dashboard.png) |
+
 | Visitor side | Owner side |
 | --- | --- |
 | Chat bubble on any website, one `<script>` line | Dashboard at `/admin` |
@@ -106,3 +110,7 @@ static/          widget.js (embeddable chat), demo website, admin dashboard
 scripts/         seed_demo.py (sample dashboard data)
 tests/           pytest suite
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
